@@ -9,7 +9,8 @@ This guide is a work-in-progress.
 * Maximum 800 path points.
 * Roughly 6000 triangles, 1200 per player.
 * Maximum 16 UV vertices per triangle (applies to textures not vert geometry)
-* Triangles that are too long will crash the game.
+* Triangles that are too long will crash the compiler.
+* To test a track should be connected in a circle to prevent crashing when the game camera floats past geometry into empty space.
 
 ## Recommended Scene Collection layout
 
