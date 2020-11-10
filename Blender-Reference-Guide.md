@@ -3,7 +3,9 @@ This guide is a work-in-progress and is not currently usable.
 ## Table of Contents
 1. [Pre-requisites](#Pre-requisites)
 2. [Limitations](#Limitations)
-2. [Extended Track Details(#Extended-Track-Details)
+3. [Extended Track Details](#Extended-Track-Details)
+4. [Graphics Editor Differences](#Graphics-Editor-Differences)
+5. [Recommended Scene Collection layout](#Recommended-Scene-Collection-layout)
 
 ## Pre-requisites:  
 * Blender
@@ -25,7 +27,7 @@ Track widths:
 
 *The AI will struggle to navigate sharp corners at narrow track widths
 
-## Graphics editor differences
+## Graphics Editor Differences
 In 3DSMax the operator can merge the vertices of differing objects. In blender this is not possible. Instead, the user must place vertices directly on-top of each other. A simple method to achieve this is to use the magnet button in vertex mode (Shortcut: Shift Tab) this will allow dragging vertices together.  
 
 <img src="https://user-images.githubusercontent.com/7255464/98733002-1ec3a100-235d-11eb-98cb-8ccc7ed6036d.png" alt="magnet menu" width="200">
