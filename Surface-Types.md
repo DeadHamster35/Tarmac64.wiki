@@ -1,6 +1,6 @@
 Surface Types
 
-type determines the material type (effects, probably sounds) and behaviour. (XXX this isn't the only thing that determines behaviour. Many out-of-bounds areas have the same surface type/flags as in-bounds areas.)
+Naming an object <surface_type>_part directs Tarmac 64 how to assign surface types to geometry. `ex. 5_part3`
 
     1: Solid. Used for pavement, tunnel walls and floor in Koopa Troopa Beach, and the track in Rainbow Road.
     2: Dirt track in several courses, edge of water pools in Royal Raceway.
