@@ -1,5 +1,3 @@
-Surface Types
-
 Naming an object <surface_type>_part directs Tarmac 64 how to assign surface types to geometry. `ex. 5_part3`
 
     1: Solid. Used for pavement, tunnel walls and floor in Koopa Troopa Beach, and the track in Rainbow Road.
