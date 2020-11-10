@@ -1,6 +1,8 @@
 
 ## Render conflict
 
+<img src="https://user-images.githubusercontent.com/7255464/98731504-0f435880-235b-11eb-808c-00f71d731944.png" alt="render conflict" width="100" height="100">
+
 ![render conflict](https://user-images.githubusercontent.com/7255464/98731504-0f435880-235b-11eb-808c-00f71d731944.png)
 
 In editor:
