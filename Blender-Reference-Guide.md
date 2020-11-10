@@ -40,22 +40,23 @@ In 3DSMax the operator can merge the vertices of differing objects. In blender t
 ## Recommended Scene Collection layout
 
 	Scene Collection
-	├── Section 1: A folder containing level geometry
+	├── Section 1: A collection containing level geometry
 	│   └── Meshes: Named: <surface>_part<number> `ex. 1_part3`
 	├── Section 2: More level geometry
 	├── Section 3: More level geometry
 	├── Section 4: More level geometry
 	├── Section 5: More level geometry
 	├── Section 6: More level geometry
-	├── Objects: A folder containing level objects
-	│   ├── Itemboxes: A folder containing itemboxes
-	│   └── Trees: A folder containing trees
-	│   └── Piranha: A folder containing piranha plants
-	├── Path: A folder containing the AI path.
+	├── Objects: A collection containing level objects
+	│   ├── Itemboxes: A collection containing itemboxes
+	│   └── Trees: A collection containing trees
+	│   └── Piranha: A collection containing piranha plants
+	├── Path: A collection containing the AI path.
 	│   └── BezierCurve: The AI path object
-	├── Rendering: A folder containing cameras and lighting
+	├── Rendering: A collection containing cameras and lighting
 	│   ├── Camera: For creating the in-game preview
 	└── └── Sun: Lights the scene
+*A collection acts akin to a folder
 *Requires the new blender script
 
 The scene collection can have as many sections as needed. All geometry may be in Section 1 with no other sections. Multiple sections allows separating parts of the map into section views to increase performance.
