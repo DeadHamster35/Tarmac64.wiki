@@ -2,7 +2,7 @@ This guide is a work-in-progress.
 
 ## Pre-requisites:  
 * Blender
-* Access to OverKart 64 on Discord
+* Access to OverKart 64 on (Discord)[https://discord.gg/NNkQSz9]
 * Tarmac 64, available in the #toolkit-download channel
 
 ## Limitations:  
