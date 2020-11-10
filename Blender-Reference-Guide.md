@@ -22,7 +22,7 @@ Track widths:
 
 ## Graphics editor differences
 In 3DSMax the operator can merge the vertices of differing objects. In blender this is not possible. Instead, the user must place vertices directly on-top of each other. This may be accomplished via the magnet button in vertex mode (Shortcut: Shift Tab).  
-<img src="https://user-images.githubusercontent.com/7255464/98732729-c2608180-235c-11eb-9cdd-17cf231ffbf9.png" alt="magnet menu" width="500">
+<img src="https://user-images.githubusercontent.com/7255464/98732729-c2608180-235c-11eb-9cdd-17cf231ffbf9.png" alt="magnet menu" width="200">
 
 
 ## Recommended Scene Collection layout
