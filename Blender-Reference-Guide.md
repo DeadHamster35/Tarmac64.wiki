@@ -1,6 +1,6 @@
 This guide is a work-in-progress and is not currently usable.
 Measurements are in blender points. To convert to 3DSMax measurements multiply by 100.
-This guide was made in Blender 2.9.
+Guide made in Blender 2.9.
 
 ## Table of Contents
 1. [Pre-requisites](#Pre-requisites)
