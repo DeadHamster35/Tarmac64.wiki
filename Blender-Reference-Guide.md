@@ -40,7 +40,7 @@ In 3DSMax the operator can merge the vertices of differing objects. In blender t
 ## Recommended Scene Collection layout
 
 	Scene Collection
-	├── Section 1: A collection containing level geometry
+	├── Section 1: A mesh containing level geometry
 	│   └── Meshes: Named: <surface>_part<number> `ex. 1_part3`
 	├── Section 2: More level geometry
 	├── Section 3: More level geometry
