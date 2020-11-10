@@ -48,9 +48,9 @@ In 3DSMax the operator can merge the vertices of differing objects. In blender t
 	├── Section 5: More level geometry
 	├── Section 6: More level geometry
 	├── Objects: A folder containing level objects
-	│   ├── itemboxes: A folder containing itemboxes
-	│   └── trees: A folder containing trees
-	│   └── piranha: A folder containing piranha plants
+	│   ├── Itemboxes: A folder containing itemboxes
+	│   └── Trees: A folder containing trees
+	│   └── Piranha: A folder containing piranha plants
 	├── Path: A folder containing the AI path.
 	│   └── BezierCurve: The AI path object
 	├── Rendering: A folder containing cameras and lighting
