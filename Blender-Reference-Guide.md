@@ -7,7 +7,7 @@ This guide is a work-in-progress.
 
 ## Limitations:  
 * Maximum 800 path points.
-* Roughly 6000 triangles 1200 per player.
+* Roughly 6000 triangles, 1200 per player.
 * Maximum 16 UV vertices (applies to textures)
 * Triangles that are too long will crash the game.
 
