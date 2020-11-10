@@ -1,3 +1,7 @@
+## Index out of range error
+
+Normally due to a triangle being too long. Try splitting it into multiple triangles.
+
 
 ## Render conflict
 In-game example:  
