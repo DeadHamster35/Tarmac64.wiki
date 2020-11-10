@@ -22,7 +22,8 @@ Guide made in Blender 2.9.
 * A track should be a complete circle to prevent crashing when the game camera floats past geometry into empty space.
 
 ## Extended track details
-* Startling line banner width: 1.75 points.
+Startling line banner width: 
+* 1.75 points.
 
 Track widths:
 * Wide: 1.5 points to 2.7 points.
