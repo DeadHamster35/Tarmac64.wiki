@@ -18,7 +18,7 @@ Guide made in Blender 2.9.
 * Maximum 800 path markers.
 * Roughly 6000 triangles, 1200 per player.
 * Maximum 15 UV vertices per triangle (applies to textures not vert geometry)
-* Triangles that are too long will crash the compiler.
+* Triangles that are too long will crash the Tarmac 64 geometry compiler.
 * A track should be a complete circle to prevent crashing when the game camera floats past geometry into empty space.
 
 ## Extended track details
