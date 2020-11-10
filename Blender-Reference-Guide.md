@@ -1,4 +1,4 @@
-This guide is a work-in-progress.
+This guide is a work-in-progress and is not currently usable.
 
 ## Pre-requisites:  
 * Blender
