@@ -2,6 +2,7 @@ This guide is a work-in-progress and is not currently usable.
 
 ## Table of Contents
 1. [Pre-requisites](#Pre-requisites)
+2. [Limitations](#Limitations)
 
 ## Pre-requisites:  
 * Blender
