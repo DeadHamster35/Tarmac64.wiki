@@ -6,7 +6,7 @@ This guide is a work-in-progress and is not currently usable.
 * Tarmac 64, available in the #toolkit-download channel
 
 ## Limitations:  
-* Maximum 800 path points.
+* Maximum 800 path markers.
 * Roughly 6000 triangles, 1200 per player.
 * Maximum 16 UV vertices per triangle (applies to textures not vert geometry)
 * Triangles that are too long will crash the compiler.
