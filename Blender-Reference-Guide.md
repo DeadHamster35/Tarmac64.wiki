@@ -14,9 +14,9 @@ This guide is a work-in-progress and is not currently usable.
 
 ## Extended track details
 Track widths:
-Wide: 1.5 points to 2.7 points.
-Medium: 1.5 points to 1 point.
-Narrow: 1 point to 0.5.*
+* Wide: 1.5 points to 2.7 points.
+* Medium: 1.5 points to 1 point.
+* Narrow: 1 point to 0.5.*
 
 *The AI will struggle to navigate sharp corners at narrow track widths
 
