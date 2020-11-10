@@ -1,4 +1,5 @@
 This guide is a work-in-progress and is not currently usable.
+Measurements are in blender points. To convert to 3DSMax measurements multiply by 100.
 
 ## Table of Contents
 1. [Pre-requisites](#Pre-requisites)
@@ -15,11 +16,13 @@ This guide is a work-in-progress and is not currently usable.
 ## Limitations:  
 * Maximum 800 path markers.
 * Roughly 6000 triangles, 1200 per player.
-* Maximum 16 UV vertices per triangle (applies to textures not vert geometry)
+* Maximum 15 UV vertices per triangle (applies to textures not vert geometry)
 * Triangles that are too long will crash the compiler.
 * A track should be a complete circle to prevent crashing when the game camera floats past geometry into empty space.
 
 ## Extended track details
+* Startling line banner width: 1.75 points.
+
 Track widths:
 * Wide: 1.5 points to 2.7 points.
 * Medium: 1.5 points to 1 point.
