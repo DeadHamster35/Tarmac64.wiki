@@ -21,7 +21,7 @@ Track widths:
 *The AI will struggle to navigate sharp corners at narrow track widths
 
 ## Graphics editor differences
-In 3DSMax the operator can merge the vertices of differing objects. In blender this is not possible. Instead, the user must place vertices directly on-top of each other. This may be accomplished via the magnet button in vertex mode (Shortcut: Shift Tab).  
+In 3DSMax the operator can merge the vertices of differing objects. In blender this is not possible. Instead, the user must place vertices directly on-top of each other. A simple method to achieve this is to use the magnet button in vertex mode (Shortcut: Shift Tab) this will allow dragging vertices together.  
 
 <img src="https://user-images.githubusercontent.com/7255464/98733002-1ec3a100-235d-11eb-98cb-8ccc7ed6036d.png" alt="magnet menu" width="200">
 
