@@ -1,9 +1,10 @@
 
 ## Render conflict
-In-game example:
+In-game example:  
+
 ![render conflict](https://user-images.githubusercontent.com/7255464/98731504-0f435880-235b-11eb-808c-00f71d731944.png)
 
-In-editor example:
+In-editor example:  
 
 <img src="https://user-images.githubusercontent.com/7255464/98731625-3bf77000-235b-11eb-95c3-ba827cadd299.png" alt="editor conflict" width="500" height="500">
 
