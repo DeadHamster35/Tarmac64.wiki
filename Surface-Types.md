@@ -1,4 +1,4 @@
-Naming an object <surface_type>_part directs Tarmac 64 how to assign surface types to geometry. `ex. 5_part3`
+Naming an object <surface_type>_part directs Tarmac 64 how to assign surface types to geometry. `ex. 5_part3` selects snow track.
 
     1: Solid. Used for pavement, tunnel walls and floor in Koopa Troopa Beach, and the track in Rainbow Road.
     2: Dirt track in several courses, edge of water pools in Royal Raceway.
