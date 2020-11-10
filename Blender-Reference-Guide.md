@@ -3,6 +3,7 @@ This guide is a work-in-progress and is not currently usable.
 ## Table of Contents
 1. [Pre-requisites](#Pre-requisites)
 2. [Limitations](#Limitations)
+2. [Extended Track Details(#Extended-Track-Details)
 
 ## Pre-requisites:  
 * Blender
