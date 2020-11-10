@@ -1,0 +1,32 @@
+This guide is a work-in-progress.
+
+** Pre-requisites:
+Blender
+Access to OverKart 64 on Discord
+Tarmac 64, available in the #toolkit-download channel
+
+** Limitations:
+Maximum 800 path points.
+Roughly 6000 triangles 1200 per player.
+Maximum 16 UV vertices (applies to textures)
+Triangles that are too long will crash the game.
+
+** Recommended Scene Collection layout
+
+Scene Collection
+├── Section 1: A folder containing level geometry
+│   └── Meshes: Named: <surface>_part<number> `ex. 1_part3`
+├── Section 2: More level geometry
+├── Section 3: More level geometry
+├── Section 4: More level geometry
+├── Section 5: More level geometry
+├── Section 6: More level geometry
+├── Objects: A folder containing level objects
+│   ├── itemboxes: A folder containing itemboxes
+│   └── trees: A folder containing trees
+│   └── piranha: A folder containing piranha plants
+├── Path: A folder containing the AI path.
+│   └── BezierCurve: The AI path object
+├── Rendering: A folder containing cameras and lighting
+│   ├── Camera: For creating the in-game preview
+└── └── Sun: Lights the scene
