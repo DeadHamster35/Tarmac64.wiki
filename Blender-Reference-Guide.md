@@ -1,5 +1,8 @@
 This guide is a work-in-progress and is not currently usable.
 
+## Table of Contents
+1. [Pre-requisites](#Pre-requisites)
+
 ## Pre-requisites:  
 * Blender
 * Access to OverKart 64 on [Discord](https://discord.gg/NNkQSz9)
