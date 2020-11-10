@@ -12,7 +12,7 @@ Maximum 16 UV vertices (applies to textures)
 Triangles that are too long will crash the game.
 
 ** Recommended Scene Collection layout
-
+```
 Scene Collection
 ├── Section 1: A folder containing level geometry
 │   └── Meshes: Named: <surface>_part<number> `ex. 1_part3`
@@ -30,3 +30,4 @@ Scene Collection
 ├── Rendering: A folder containing cameras and lighting
 │   ├── Camera: For creating the in-game preview
 └── └── Sun: Lights the scene
+```
