@@ -5,7 +5,7 @@ Guide made in Blender 2.9.
 ## Table of Contents
 1. [Pre-requisites](#Pre-requisites)
 2. [Limitations](#Limitations)
-3. [Extended Track Details](#Extended-Track-Details)
+3. [Track Details](#Track-Details)
 4. [Graphics Editor Differences](#Graphics-Editor-Differences)
 5. [Recommended Scene Collection layout](#Recommended-Scene-Collection-layout)
 
@@ -21,7 +21,7 @@ Guide made in Blender 2.9.
 * Triangles that are too long will crash the Tarmac 64 geometry compiler.
 * A track should be a complete circle to prevent crashing when the game camera floats past geometry into empty space.
 
-## Extended track details
+## Track Details
 Startling line banner width: 
 * 1.75 points.
 
