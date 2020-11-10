@@ -39,4 +39,4 @@ Track widths:
 	├── Rendering: A folder containing cameras and lighting
 	│   ├── Camera: For creating the in-game preview
 	└── └── Sun: Lights the scene
-* Requires the new blender script
+*Requires the new blender script
