@@ -61,7 +61,7 @@ Track widths:
 <p align="left">
 <img align="right" src="https://user-images.githubusercontent.com/7255464/98769984-61f23400-239e-11eb-949a-3b5b9d0db5b7.png" alt="Scene collection" width="200">  
 Create as many geometry holding section collections as required. The OK64.POP script processes them all automatically. All geometry may be in Section 1 with no other sections. Multiple sections allows separating parts of the map into section views to increase performance. Review the 
-[Blender Script](#Blender Script and OK64POP) article for more information.
+[Blender Script](wiki/Blender-Script-and-OK64POP) article for more information.
 It is okay to sort this list in a differing manner or place collections in other collections.
 </p>  
 
