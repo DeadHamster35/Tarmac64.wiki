@@ -58,11 +58,11 @@ Track widths:
 	└── └── Sun: Lights the scene
 *A collection acts akin to a folder  
 *Requires the new edition of the blender script by MegaMech
-<img src="https://user-images.githubusercontent.com/7255464/98769984-61f23400-239e-11eb-949a-3b5b9d0db5b7.png" alt="Export Settings" width="300">  
-
+<p align="left">
+<img align="right" src="https://user-images.githubusercontent.com/7255464/98769984-61f23400-239e-11eb-949a-3b5b9d0db5b7.png" alt="Scene collection" width="300">  
 The scene collection can have as many sections as needed. All geometry may be in Section 1 with no other sections. Multiple sections allows separating parts of the map into section views to increase performance. Review the [Blender Script](Blender-Script-and-OK64.POP) article for more information.
 It is okay to sort this list in a differing manner or place collections in other collections.
-
+</p>
 ## Graphics Editor Differences
 <p align="left">
 <img align="right" src="https://user-images.githubusercontent.com/7255464/98733002-1ec3a100-235d-11eb-98cb-8ccc7ed6036d.png" alt="magnet menu" width="200">
