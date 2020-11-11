@@ -71,3 +71,5 @@ In 3DSMax the operator can merge the vertices of differing objects. In blender t
 The BezierCurve is used to generate AI Pathing, without a BezierCurve Lakitu will not place racers on the track. The visible wire that follows along path markers (data points) does not effect anything. However, the path markers must be properly positioned near the center of the track akin to below:  
 <img src="https://user-images.githubusercontent.com/7255464/98750619-a9b39400-237b-11eb-815b-663d5cdd7bb7.png" alt="magnet menu" width="600">  
 Fig2. Left, object mode. Right, edit mode.
+
+One method of aligning path markers quickly is to use the top-down viewport with magnet-to-faces mode enabled.
