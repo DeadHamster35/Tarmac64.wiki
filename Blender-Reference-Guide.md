@@ -48,10 +48,9 @@ Track widths:
 	├── Section 4: More level geometry
 	├── Section 5: More level geometry
 	├── Section 6: More level geometry
-	├── Objects: A collection containing level objects
-	│   ├── Itemboxes: A collection containing itemboxes
-	│   └── Trees: A collection containing trees
-	│   └── Piranha: A collection containing piranha plants
+	├── Itemboxes: A collection containing itemboxes
+	├── Trees: A collection containing trees
+	├── Piranha: A collection containing piranha plants
 	├── Path: A collection containing the AI path.
 	│   └── BezierCurve: The AI path object
 	├── Rendering: A collection containing cameras and lighting
@@ -59,8 +58,10 @@ Track widths:
 	└── └── Sun: Lights the scene
 *A collection acts akin to a folder  
 *Requires the new edition of the blender script by MegaMech
+<img src="https://user-images.githubusercontent.com/7255464/98769984-61f23400-239e-11eb-949a-3b5b9d0db5b7.png" alt="Export Settings" width="300">  
 
 The scene collection can have as many sections as needed. All geometry may be in Section 1 with no other sections. Multiple sections allows separating parts of the map into section views to increase performance. Review the [Blender Script](Blender-Script-and-OK64.POP) article for more information.
+It is okay to sort this list in a differing manner or place collections in other collections.
 
 ## Graphics Editor Differences
 <p align="left">
