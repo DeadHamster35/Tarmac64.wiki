@@ -1,0 +1,1 @@
+The blender script collections objects from the scene collection by name.
