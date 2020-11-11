@@ -6,8 +6,9 @@ Guide made in Blender 2.9.
 1. [Pre-requisites](#Pre-requisites)
 2. [Limitations](#Limitations)
 3. [Track Details](#Track-Details)
-4. [Graphics Editor Differences](#Graphics-Editor-Differences)
-5. [Recommended Scene Collection layout](#Recommended-Scene-Collection-layout)
+4. [Recommended Scene Collection layout](#Recommended-Scene-Collection-layout)
+5. [Graphics Editor Differences](#Graphics-Editor-Differences)
+6. [Pathing](#Pathing)
 
 ## Pre-requisites:  
 * Blender
@@ -19,6 +20,8 @@ Guide made in Blender 2.9.
 * Roughly 6000 triangles, 1500 per player.
 * Maximum 15 UV vertices per triangle (applies to textures not vert geometry)
 * Triangles that are too long will crash the Tarmac 64 geometry compiler.
+* Textures resolution must be 16x16, 32x32, 64x32, or 32x64. Any other sizes will crash the compiler including 31x32.
+* Transparent textures require a 1-bit alpha on a 32x32 texture.
 * A track should be a complete circle to prevent crashing when the game camera floats past geometry into empty space.
 
 ## Track Details
@@ -31,11 +34,6 @@ Track widths:
 * Narrow: 1 point to 0.5.*
 
 *The AI will struggle to navigate sharp corners at narrow track widths
-
-## Graphics Editor Differences
-In 3DSMax the operator can merge the vertices of differing objects. In blender this is not possible. Instead, the user must place vertices directly on-top of each other. A simple method to achieve this is to use the magnet button in vertex mode (Shortcut: Shift Tab) this will allow dragging vertices together. Objects not connected together by vertex can result in karts falling through the geometry. Karts stick continuously to the current geometry object until they are airborne wherein it chooses the landed on geometry to stick to.  
-
-<img src="https://user-images.githubusercontent.com/7255464/98733002-1ec3a100-235d-11eb-98cb-8ccc7ed6036d.png" alt="magnet menu" width="200">
 
 ## Recommended Scene Collection layout
 
@@ -60,3 +58,12 @@ In 3DSMax the operator can merge the vertices of differing objects. In blender t
 *Requires the new blender script
 
 The scene collection can have as many sections as needed. All geometry may be in Section 1 with no other sections. Multiple sections allows separating parts of the map into section views to increase performance.
+
+## Graphics Editor Differences
+In 3DSMax the operator can merge the vertices of differing objects. In blender this is not possible. Instead, the user must place vertices directly on-top of each other. A simple method to achieve this is to use the magnet button in vertex mode (Shortcut: Shift Tab) this will allow dragging vertices together. Objects not connected together by vertex can result in karts falling through the geometry. Karts stick continuously to the current geometry object until they are airborne wherein it chooses the landed on geometry to stick to.  
+
+<img src="https://user-images.githubusercontent.com/7255464/98733002-1ec3a100-235d-11eb-98cb-8ccc7ed6036d.png" alt="magnet menu" width="200">
+
+## Pathing
+
+The BezierCurve is used to generate AI Pathing. Without a BezierCurve Lakitu will not place players on the track.
