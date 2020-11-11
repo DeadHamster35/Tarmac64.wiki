@@ -20,7 +20,7 @@ Guide made in Blender 2.9.
 * Roughly 6000 triangles, 1500 per player.
 * Maximum 15 UV vertices per triangle (applies to textures not vert geometry)
 * Triangles that are too long will crash the Tarmac 64 geometry compiler.
-* Textures resolution must be 16x16, 32x32, 64x32, or 32x64. Any other sizes will crash the compiler including 31x32.
+* Texture dimensions must be 16x16, 32x32, 64x32, or 32x64. Any other sizes will crash the compiler including 31x32.
 * Transparent textures require a 1-bit alpha on a 32x32 texture.
 * A track should be a complete circle to prevent crashing when the game camera floats past geometry into empty space.
 
