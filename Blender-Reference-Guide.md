@@ -72,4 +72,4 @@ The BezierCurve is used to generate AI Pathing, without a BezierCurve Lakitu wil
 <img src="https://user-images.githubusercontent.com/7255464/98750619-a9b39400-237b-11eb-815b-663d5cdd7bb7.png" alt="magnet menu" width="600">  
 Fig2. Left, object mode. Right, edit mode.
 
-One method of aligning path markers quickly is to use the top-down viewport with magnet-to-faces mode enabled.
+One method of aligning path markers quickly is to use the top-down viewport with the magnet-to-faces mode enabled.
