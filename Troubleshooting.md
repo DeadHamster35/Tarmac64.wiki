@@ -3,7 +3,7 @@
 Normally due to a triangle being too long. Try splitting it into multiple triangles.
 
 ## Scaling issues or missing geometry
-In blender press CTRL+A and click `Apply Transformations`
+In blender press `CTRL+A` and click `Apply Transformations`. Experiment checking `Apply Transform` in export settings.
 
 ## Render conflict
 In-game example:  
