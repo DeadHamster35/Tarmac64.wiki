@@ -13,3 +13,7 @@ autoPopulate = True
 
 scale = 100
 ```
+
+## OK64.POP
+
+The OK64.POP file extends the C# .FBX library ASSIMP allowing for a customized export and import experience. ASSIMP does not have a splines feature nor any sort of organization. The Blender script file has been developed to reinforce Blenders collection feature. Without it course objects would have to be inside of another object to organize which objects go where. A quality of life improvement.
