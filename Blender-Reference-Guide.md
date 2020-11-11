@@ -82,4 +82,5 @@ One method of aligning path markers quickly is to use the top-down viewport with
 Geometry placed in this collection allows visual rendering with no collision.
 
 ## Export Settings
+Blender 2.9  
 <img src="https://user-images.githubusercontent.com/7255464/98765835-23f41080-239c-11eb-9a88-b6b9213ca6c2.png" alt="Export Settings" width="700">
