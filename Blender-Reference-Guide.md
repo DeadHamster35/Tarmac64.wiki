@@ -10,6 +10,7 @@ Measurements are in blender points. To convert to 3DSMax multiply measurements b
 4. [Recommended Scene Collection layout](#Recommended-Scene-Collection-layout)
 5. [Graphics Editor Differences](#Graphics-Editor-Differences)
 6. [Pathing](#Pathing)
+7. [Course Master Objets](#Course-Master-Objects)
 
 ## Pre-requisites:  
 * Blender
@@ -74,3 +75,7 @@ The BezierCurve is used to generate AI Pathing, without a BezierCurve Lakitu wil
 Fig2. Left, object mode. Right, edit mode.
 
 One method of aligning path markers quickly is to use the top-down viewport with the magnet-to-faces mode enabled.
+
+## Course Master Objects
+
+Geometry placed in this collection allows visual rendering with no collision.
