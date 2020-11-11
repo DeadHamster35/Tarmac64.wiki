@@ -2,6 +2,8 @@
 
 Normally due to a triangle being too long. Try splitting it into multiple triangles.
 
+## Scaling issues or missing geometry
+In blender press CTRL+A and click `Apply Transformations`
 
 ## Render conflict
 In-game example:  
