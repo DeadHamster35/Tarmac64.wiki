@@ -9,6 +9,8 @@ Measurements are in blender points. To convert to 3DSMax multiply measurements b
 5. [Graphics Editor Differences](#Graphics-Editor-Differences)
 6. [Pathing](#Pathing)
 
+[Template blender project 436KB](https://github.com/DeadHamster35/Tarmac64/files/5520916/Starting.zip)
+
 ## Pre-requisites:  
 * Blender
 * Access to OverKart 64 on [Discord](https://discord.gg/NNkQSz9)
