@@ -11,6 +11,7 @@ Measurements are in blender points. To convert to 3DSMax multiply measurements b
 5. [Graphics Editor Differences](#Graphics-Editor-Differences)
 6. [Pathing](#Pathing)
 7. [Course Master Objets](#Course-Master-Objects)
+8. [Export Settings](#Export-Settings)
 
 ## Pre-requisites:  
 * Blender
@@ -79,3 +80,7 @@ One method of aligning path markers quickly is to use the top-down viewport with
 ## Course Master Objects
 
 Geometry placed in this collection allows visual rendering with no collision.
+
+## Export Settings
+
+[Export Settings](https://user-images.githubusercontent.com/7255464/98765835-23f41080-239c-11eb-9a88-b6b9213ca6c2.png)
