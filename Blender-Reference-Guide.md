@@ -55,7 +55,7 @@ Track widths:
 	│   ├── Camera: For creating the in-game preview
 	└── └── Sun: Lights the scene
 *A collection acts akin to a folder
-*Requires the new blender script
+*Requires the new edition of the blender script by MegaMech
 
 The scene collection can have as many sections as needed. All geometry may be in Section 1 with no other sections. Multiple sections allows separating parts of the map into section views to increase performance.
 
