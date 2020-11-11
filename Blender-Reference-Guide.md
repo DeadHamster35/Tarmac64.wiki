@@ -61,7 +61,7 @@ The scene collection can have as many sections as needed. All geometry may be in
 
 ## Graphics Editor Differences
 <p align="left">
-<p align="right"
+<p align="right">
 <img src="https://user-images.githubusercontent.com/7255464/98733002-1ec3a100-235d-11eb-98cb-8ccc7ed6036d.png" alt="magnet menu" width="200">
 Fig1. Magnet menu.
 </p>
