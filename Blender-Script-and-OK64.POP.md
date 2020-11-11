@@ -2,6 +2,8 @@ The Tarmac blender script collects objects from the scene collection by name and
 
 The script contains several easily modifiable variables. Collection names may be modified to the operators desire. Turning off autoPopulate prevents the script from creating collections missing from the project. This may create errors requiring removal of the error-inducing function. Blender scales .FBX files in a manner that differs from 3DSMax. To convert between the two programs it requires multiplication or division of a hundred to coordinate values. This is what the scale variable does. It's left exposed in-case tweaking is needed or if removal of scaling is required.  
 
+The script comes with Tarmac 64.
+
 Renaming these variables requires renaming any relevant pre-existing collections to reflect the new names in the script.
 ```
 sections_name = "Section"
