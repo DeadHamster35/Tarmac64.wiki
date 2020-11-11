@@ -58,7 +58,7 @@ Track widths:
 *A collection acts akin to a folder  
 *Requires the new edition of the blender script by MegaMech
 
-The scene collection can have as many sections as needed. All geometry may be in Section 1 with no other sections. Multiple sections allows separating parts of the map into section views to increase performance.
+The scene collection can have as many sections as needed. All geometry may be in Section 1 with no other sections. Multiple sections allows separating parts of the map into section views to increase performance. Review [Blender Script](Blender-Script) article for more information.
 
 ## Graphics Editor Differences
 <p align="left">
