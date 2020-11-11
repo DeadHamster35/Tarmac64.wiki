@@ -1,6 +1,8 @@
 This guide only supports the unreleased new version of Tarmac and was designed with Blender 2.9.  
 Measurements are in blender points. To convert to 3DSMax multiply measurements by 100.
 
+[Template blender project 436KB](https://github.com/DeadHamster35/Tarmac64/files/5520916/Starting.zip)
+
 ## Table of Contents
 1. [Pre-requisites](#Pre-requisites)
 2. [Limitations](#Limitations)
@@ -8,8 +10,6 @@ Measurements are in blender points. To convert to 3DSMax multiply measurements b
 4. [Recommended Scene Collection layout](#Recommended-Scene-Collection-layout)
 5. [Graphics Editor Differences](#Graphics-Editor-Differences)
 6. [Pathing](#Pathing)
-
-[Template blender project 436KB](https://github.com/DeadHamster35/Tarmac64/files/5520916/Starting.zip)
 
 ## Pre-requisites:  
 * Blender
