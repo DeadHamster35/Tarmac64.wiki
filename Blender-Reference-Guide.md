@@ -64,7 +64,7 @@ The scene collection can have as many sections as needed. All geometry may be in
 <p align="right">
 <img src="https://user-images.githubusercontent.com/7255464/98733002-1ec3a100-235d-11eb-98cb-8ccc7ed6036d.png" alt="magnet menu" width="200">
 Fig1. Magnet menu.
-</p>
+</p>  
 In 3DSMax the operator can merge the vertices of differing objects. In blender this is not possible. Instead, the user must place vertices directly on-top of each other. A simple method to achieve this is to use the magnet button in vertex mode (Shortcut: Shift Tab) this will allow dragging vertices together. Objects not connected together by vertex can result in karts falling through the geometry. Karts stick continuously to the current geometry object until they are airborne wherein it chooses the landed on geometry to stick to.  
 </p>  
 
