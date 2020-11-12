@@ -11,7 +11,8 @@ Measurements are in blender points. To convert to 3DSMax multiply measurements b
 5. [Graphics Editor Differences](#Graphics-Editor-Differences)
 6. [Pathing](#Pathing)
 7. [Course Master Objets](#Course-Master-Objects)
-8. [Export Settings](#Export-Settings)
+8. [Collision Surface Types](#Collision-Surface-Types)
+9. [Export Settings](#Export-Settings)
 
 ## Pre-requisites:  
 * Blender
@@ -26,11 +27,12 @@ Measurements are in blender points. To convert to 3DSMax multiply measurements b
 * Texture dimensions must be 32x32, 64x32, or 32x64. Any other sizes will crash the compiler including 31x32.
 * Transparent textures require a 1-bit alpha on a 32x32 texture.
 * A track should be a complete circle to prevent crashing when the game camera floats past geometry into empty space.
-* Geometry coordinates use int16. This means the level boundaries are at 32,767.
 
 ## Track Details
 Starting line banner width: 
 * 1.75 points.
+Maximum level boundaries
+* Geometry coordinates use int16. This means the level boundaries are at 32,767.
 
 Track widths:
 * Wide: 1.5 points to 2.7 points.
@@ -84,6 +86,17 @@ One method of aligning path markers quickly is to use the top-down viewport with
 ## Course Master Objects
 
 Geometry placed in this collection allows visual rendering with no collision.
+
+## Collision Surface Types
+
+Colouring vertices the following colours will set those actions for that area.
+
+```
+153, 0, 153 - Player tumbles
+0, 153, 153 - No collision
+255, 0, 0 - Darkens the player
+230, 204, 0 - Out of bounds
+```
 
 ## Export Settings
 
