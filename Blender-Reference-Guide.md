@@ -24,7 +24,7 @@ Measurements are in blender points. To convert to 3DSMax multiply measurements b
 * Roughly 6000 triangles, 1500 per player.
 * Maximum 15 UV vertices per triangle (applies to textures not vert geometry)
 * Triangles that are too long will crash the Tarmac 64 geometry compiler.
-* Texture dimensions must be a power of 2 of 32x32, 32x64, 64x64, 32x96, 96x64.
+* Texture dimensions require powers of 2 of 32x32. (32x64, 64x64, 32x96, 96x64, etc.)
 * Transparent textures require a 1-bit alpha on a 32x32 texture.
 * A track should be a complete circle to prevent crashing when the game camera floats past geometry into empty space.
 
