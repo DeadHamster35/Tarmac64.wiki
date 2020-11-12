@@ -26,6 +26,7 @@ Measurements are in blender points. To convert to 3DSMax multiply measurements b
 * Texture dimensions must be 32x32, 64x32, or 32x64. Any other sizes will crash the compiler including 31x32.
 * Transparent textures require a 1-bit alpha on a 32x32 texture.
 * A track should be a complete circle to prevent crashing when the game camera floats past geometry into empty space.
+* Geometry coordinates use int16. This means the level boundaries are at 32,767.
 
 ## Track Details
 Starting line banner width: 
