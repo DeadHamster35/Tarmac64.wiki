@@ -1,6 +1,6 @@
 ## Index out of range error
 
-Normally due to a triangle being too long. Try splitting it into multiple triangles.
+Normally due to a triangle being too long. Try splitting the longest triangles into multiple triangles.
 
 ## Scaling issues or missing geometry
 In blender press `CTRL+A` and click `Apply Transformations`. Experiment checking `Apply Transform` in export settings.
