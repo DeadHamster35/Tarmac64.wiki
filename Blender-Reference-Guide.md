@@ -31,6 +31,7 @@ Measurements are in blender points. To convert to 3DSMax multiply measurements b
 ## Track Details
 Starting line banner width: 
 * 1.75 points.  
+
 Maximum level boundaries:
 * Geometry coordinates use int16. This means the level boundaries are at 32,767.
 
