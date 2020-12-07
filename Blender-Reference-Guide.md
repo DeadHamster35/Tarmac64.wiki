@@ -21,7 +21,7 @@ Measurements are in blender points. To convert to 3DSMax multiply measurements b
 
 ## Limitations:  
 * Maximum 800 path markers.
-* Maximum ~6000 triangles, 1500 per player.
+* Maximum ~6000 triangles, 1500 per player. Perhaps unlimited for emulator.
 * Maximum 15 UV vertices per triangle (applies to textures not vert geometry)
 * Triangles that are too long will crash the Tarmac 64 geometry compiler.
 * Texture dimensions require powers of 2 of 32x32. (32x64, 64x64, 32x96, 96x64, etc.)
