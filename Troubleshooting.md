@@ -14,6 +14,6 @@ In-editor example:
 
 <img src="https://user-images.githubusercontent.com/7255464/98731625-3bf77000-235b-11eb-95c3-ba827cadd299.png" alt="editor conflict" width="500" height="500">
 
-Solved by adding more vertices to the objects and connecting the vertices together:
+Observe that two separate objects are overlapping each other. Solve this by adding more vertices to the objects and connecting the vertices together:
 
 <img src="https://user-images.githubusercontent.com/7255464/98731647-431e7e00-235b-11eb-91cc-d437566b2322.png" alt="editor conflict" width="500" height="500">
