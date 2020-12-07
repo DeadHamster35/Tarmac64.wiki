@@ -33,7 +33,7 @@ Starting line banner width:
 * 1.75 points.  
 
 Maximum level boundaries:
-* Geometry coordinates use int16. This means the level boundaries are at 32,767.
+* Geometry coordinates use int16. This means the level boundaries are at -+32,767.
 
 Track widths:
 * Wide: 1.5 points to 2.7 points.
