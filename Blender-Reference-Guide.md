@@ -1,4 +1,4 @@
-This guide was designed around Blender 2.9 and features that has not been implemented. Use this as a guide only and not an instructional manual.
+This guide was designed around Blender 2.9 and unimplemented features. Use this as a guide only and not an instructional manual.
 Measurements are in blender points. To convert to 3DSMax multiply measurements by 100.
 
 [Template blender project 436KB](https://github.com/DeadHamster35/Tarmac64/files/5520916/Starting.zip)
