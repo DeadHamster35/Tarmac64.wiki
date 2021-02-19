@@ -1,4 +1,4 @@
-This guide only supports the unreleased new version of Tarmac and was designed with Blender 2.9.  
+This guide was designed around Blender 2.9 and a feature that was never implemented. Use this as a guide only and not an instructional manual.
 Measurements are in blender points. To convert to 3DSMax multiply measurements by 100.
 
 [Template blender project 436KB](https://github.com/DeadHamster35/Tarmac64/files/5520916/Starting.zip)
