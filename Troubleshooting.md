@@ -5,7 +5,7 @@
 4. [Render conflicts](#render-conflicts)
 
 ## Karts drive through surface or drives on a wall
-Kart's stick continuously to their current geographical object. Transferring to new geography requires the beginning of a new object parallel to the old object or an aerial maneuver (ex. a jump).
+This issue normally relates to transferring karts to new geographical objects. Kart's stick continuously to their current geographical object. Transferring to new geography requires the beginning of a new object running parallel to the old object or an aerial maneuver (ex. a jump).
 
 Examples:
 
