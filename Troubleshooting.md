@@ -1,5 +1,13 @@
-## Kart goes through surface or drives onto a wall
+## Karts drive through surface or drives on a wall
 Kart's stick continuously to their current geographical object. Transferring to new geography requires the beginning of a new object parallel to the old object or an aerial maneuver (ex. a jump).
+
+Examples:
+
+This first example should work as a wall since it is perpendicular enough. However, this is not the best practice and can result in unknown behaviour. In the second example, the kart will likely drive through the wall.
+[Perpendicular wall](https://user-images.githubusercontent.com/7255464/121463360-2426af80-c96f-11eb-8e55-68284555ac24.png)
+
+This approach to geography is the best practice.
+[Proper usage](https://user-images.githubusercontent.com/7255464/121463363-2557dc80-c96f-11eb-9f6f-4047f9419e0c.png)
 
 ## Index out of range error
 
