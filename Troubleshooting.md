@@ -7,7 +7,7 @@ This first example should work as a wall since it is perpendicular enough. Howev
 
 <img src="https://user-images.githubusercontent.com/7255464/121463360-2426af80-c96f-11eb-8e55-68284555ac24.png" alt="perpendicular walls" height="500">
 
-This approach to geography is the best practice.  
+The following approach to modelling geography is the best practice.  
 
 <img src="https://user-images.githubusercontent.com/7255464/121463363-2557dc80-c96f-11eb-9f6f-4047f9419e0c.png" alt="perpendicular walls" height="500">
 
