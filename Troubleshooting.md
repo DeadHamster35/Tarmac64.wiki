@@ -9,9 +9,9 @@ This issue normally relates to transferring karts to new geographical objects. K
 
 Examples:
 
-This first example should work as a wall since it is perpendicular enough. However, this is not the best practice and can result in unknown behaviour. In the second example, the kart will likely drive through the wall.
+The first example below will result in the kart driving through the ramping geography keeping to its current ground. The second example displays good modelling for Mario Kart 64 because the original geographical object ends when the ramp begins. In other words, when a kart drives into the ramp the game will only have one option to use for ground; the ramp.
 
-<img src="https://user-images.githubusercontent.com/7255464/121463360-2426af80-c96f-11eb-8e55-68284555ac24.png" alt="perpendicular walls" height="500">
+<img src="https://user-images.githubusercontent.com/7255464/121465463-18d58300-c973-11eb-8082-39ad59dce8e7.png" alt="perpendicular walls" height="500">
 
 The following approach to modelling geography is the best practice:  
 <img src="https://user-images.githubusercontent.com/7255464/121463363-2557dc80-c96f-11eb-9f6f-4047f9419e0c.png" alt="perpendicular walls" height="500">
