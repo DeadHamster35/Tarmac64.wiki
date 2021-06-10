@@ -1,11 +1,11 @@
 ### Table of Contents
-1. [Driving through surfaces](#karts-drive-through-surface-or-drives-on-a-wall)
+1. [Driving through surfaces](#karts-driving-through-surfaces-or-driving-onto-walls)
 2. [Index out of range error](#index-out-of-range-error)
 3. [Scaling issues or missing geometry](#scaling-issues-or-missing-geometry)
 4. [Render conflicts](#render-conflicts)
 
-## Karts drive through surface or drives on a wall
-This issue normally relates to transferring karts to new geographical objects. Kart's stick continuously to their current geographical object. Transferring to new geography requires the beginning of a new object running parallel to the old object or an aerial maneuver (ex. a jump).
+## Karts driving through surfaces or driving onto walls
+This issue arises when transferring karts to new geographical objects. Kart's stick continuously to their current geographical object. Transferring to new geography requires the beginning of a new object running parallel to the old object or an aerial maneuver (ex. a jump).
 
 Examples:
 
