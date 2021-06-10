@@ -1,5 +1,5 @@
 ## Kart goes through surface or drives onto a wall
-Kart's stick continuously to their current geographical object. Change of geography either requires a parrelel transfer or transfer via air (ex. a jump).
+Kart's stick continuously to their current geographical object. Transferring to new geography requires the beginning of a new object parallel to the old object or an aerial maneuver (ex. a jump).
 
 ## Index out of range error
 
