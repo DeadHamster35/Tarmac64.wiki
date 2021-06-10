@@ -1,5 +1,5 @@
 ### Table of Contents
-1. [Driving through surfaces](#karts-driving-through-surfaces-or-driving-onto-walls)
+1. [Karts driving through surfaces or driving onto walls](#karts-driving-through-surfaces-or-driving-onto-walls)
 2. [Index out of range error](#index-out-of-range-error)
 3. [Scaling issues or missing geometry](#scaling-issues-or-missing-geometry)
 4. [Render conflicts](#render-conflicts)
