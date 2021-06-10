@@ -18,7 +18,7 @@ This variation of the first example does not constitute good practice either. It
 The harsh angle of this wall will likely work as intended. However, it may result in unknown behaviour and as such is not good practice.  
 <img src="https://user-images.githubusercontent.com/7255464/121465485-1ffc9100-c973-11eb-95a7-d5ab3168a99d.png" alt="perpendicular walls" width="436">  
 
-The two examples below constitute good modelling practices.
+The two examples below constitute good modelling practices.  
 <img src="https://user-images.githubusercontent.com/7255464/121467024-9601f780-c975-11eb-9ba0-f35f27e85661.png" alt="perpendicular walls" width="436">
 
 ## Index out of range error
