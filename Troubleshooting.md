@@ -1,3 +1,6 @@
+## Kart goes through surface or drives onto a wall
+Kart's stick continuously to their current geographical object. Change of geography either requires a parrelel transfer or transfer via air (ex. a jump).
+
 ## Index out of range error
 
 Normally due to a triangle being too long. Try splitting the longest triangles into multiple triangles.
