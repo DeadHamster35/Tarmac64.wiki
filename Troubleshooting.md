@@ -1,3 +1,9 @@
+### Table of Contents
+1. [Driving through surfaces](#karts-drive-through-surface-or-drives-on-a-wall)
+2. [Index out of range error](#index-out-of-range-error)
+3. [Scaling issues or missing geometry](#scaling-issues-or-missing-geometry)
+4. [Render conflicts](#render-conflicts)
+
 ## Karts drive through surface or drives on a wall
 Kart's stick continuously to their current geographical object. Transferring to new geography requires the beginning of a new object parallel to the old object or an aerial maneuver (ex. a jump).
 
@@ -17,7 +23,7 @@ Normally due to a triangle being too long. Try splitting the longest triangles i
 ## Scaling issues or missing geometry
 In blender press `CTRL+A` and click `Apply Transformations`. Experiment checking `Apply Transform` in export settings.
 
-## Render conflict
+## Render conflicts
 In-game example:  
 
 ![render conflict](https://user-images.githubusercontent.com/7255464/98731504-0f435880-235b-11eb-808c-00f71d731944.png)
