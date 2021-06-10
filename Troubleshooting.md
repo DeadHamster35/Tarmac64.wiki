@@ -9,7 +9,7 @@ This issue arises when transferring karts to new geographical objects. Karts sti
 
 Examples:
 
-The first example below will result in the kart ignoring the ramp. It will drive through the ramping geography keeping to its current ground. The second example displays good modelling for Mario Kart 64 because the original geographical object ends when the ramp begins. In other words, when a kart drives into the ramp the game will only have one option to use for ground; the ramp.  
+The first example below will result in karts ignoring the ramp. They will drive through the ramping geography keeping to the current racing surface. The second example displays good modelling for Mario Kart 64 because the original geographical object ends when the ramp begins. In other words, when a kart drives into the ramp the game will only have one option to use for ground; the ramp.  
 
 <img src="https://user-images.githubusercontent.com/7255464/121465463-18d58300-c973-11eb-8082-39ad59dce8e7.png" alt="perpendicular walls" height="500">  
 
