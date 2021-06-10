@@ -13,8 +13,10 @@ The first example below will result in the kart driving through the ramping geog
 
 <img src="https://user-images.githubusercontent.com/7255464/121465463-18d58300-c973-11eb-8082-39ad59dce8e7.png" alt="perpendicular walls" height="500">
 
-The following approach to modelling geography is the best practice:  
-<img src="https://user-images.githubusercontent.com/7255464/121463363-2557dc80-c96f-11eb-9f6f-4047f9419e0c.png" alt="perpendicular walls" height="500">
+This variation of the first example does not constitute good practice either. It will also result in the kart sticking to the original ground and not transferring to the ramp.
+<img src="https://user-images.githubusercontent.com/7255464/121465470-1a9f4680-c973-11eb-982c-846703483c8a.png" alt="perpendicular walls" height="500">
+The harsh angle of this wall will likely work as intended. However, it may result in unknown behaviour and as such is not good practice.
+<img src="https://user-images.githubusercontent.com/7255464/121465485-1ffc9100-c973-11eb-95a7-d5ab3168a99d.png" alt="perpendicular walls" height="500">
 
 ## Index out of range error
 
