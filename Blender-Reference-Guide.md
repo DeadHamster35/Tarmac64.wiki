@@ -1,5 +1,4 @@
-This guide was designed around Blender 2.9 and unimplemented features. Use this as a guide only and not an instructional manual.
-Measurements are in blender points. To convert to 3DSMax multiply measurements by 100.
+Measurements are in blender points. To convert to 3DSMax multiply measurements by 100 (Note: 3DSMax and Blender use the same measurements if setup correctly).
 
 [Template blender project 436KB](https://github.com/DeadHamster35/Tarmac64/files/5520916/Starting.zip)
 
@@ -41,33 +40,6 @@ Track widths:
 * Narrow: 1 point to 0.5.*
 
 *The AI will struggle to navigate sharp corners at narrow track widths
-
-## Recommended Scene Collection layout
-
-	Scene Collection
-	├── Section 1: A collection containing level geometry
-	│   └── Meshes: Named: <surface>_part<number> `ex. 1_part3`
-	├── Section 2: More level geometry
-	├── Section 3: More level geometry
-	├── Section 4: More level geometry
-	├── Section 5: More level geometry
-	├── Section 6: More level geometry
-	├── Itemboxes: A collection containing itemboxes
-	├── Trees: A collection containing trees
-	├── Piranha: A collection containing piranha plants
-	├── Path: A collection containing the AI path.
-	│   └── BezierCurve: The AI path object
-	├── Rendering: A collection containing cameras and lighting
-	│   ├── Camera: For creating the in-game preview
-	└── └── Sun: Lights the scene
-*A collection acts akin to a folder  
-*Requires the new edition of the blender script by MegaMech
-<p align="left">
-<img align="right" src="https://user-images.githubusercontent.com/7255464/98769984-61f23400-239e-11eb-949a-3b5b9d0db5b7.png" alt="Scene collection" width="200">  
-Create as many geometry holding section collections as required. The OK64.POP script processes them all automatically. All geometry may be in Section 1 with no other sections. Multiple sections allows separating parts of the map into section views to increase performance. Review the [[Blender Script|Blender-Script-and-OK64.POP]] article for more information.
-It is okay to sort this list in a differing manner or place collections in other collections.
-</p> 
-
 
 ## 3DSMax vs Blender
 <p align="left">
