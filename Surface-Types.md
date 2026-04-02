@@ -18,9 +18,22 @@ Naming an object <surface_type>_part directs Tarmac 64 how to assign surface typ
     16: Rickety wood/rope bridges.
     17: Solid wooden bridges.
     252: Boost ramp used in DK's Jungle Parkway. When driving on this surface your speed is locked to about 60km/h.
-    253: Out of bounds. Lakitu will pick you up when you land on this. Only used by the island in DK's Jungle Parkway.
+    253: Out of bounds. Lakitu will pick you up when you land on this. Only used by the island in DK's Jungle Parkway. Requires collision with surface.
     254: Boost ramp used in Royal Raceway. When driving on this surface your speed is locked and gravity is reduced.
     255: Solid, used for walls and the ramps in Koopa Troopa Beach.
 
 
+
+The following Vertex Colors can be used on individual polygons to apply the accompanying response; 
+
+Red Channel
+253 = Slope Face  (Force Tumble)
+254 = Out of Bounds (Includes Airborne Racers  [See Surface 253])
+255 = Shadow Area (Racers become dark)
+
+Green Channel
+255 = No Collision 
+
+
 [Source, micro500, github-wiki, accessed November 10, 2020.](https://github.com/micro500/mariokart64/wiki/Surface-Map)
+
