@@ -27,11 +27,13 @@ Naming an object <surface_type>_part directs Tarmac 64 how to assign surface typ
 The following Vertex Colors can be used on individual polygons to apply the accompanying response; 
 
 Red Channel
-    253: Slope Face  (Force Tumble)
-    254: Out of Bounds (Includes Airborne Racers  [See Surface 253])
-    255: Shadow Area (Racers become dark)
+
+     253: Slope Face  (Force Tumble)
+     254: Out of Bounds (Includes Airborne Racers  [See Surface 253])
+     255: Shadow Area (Racers become dark)
 
 Green Channel
+
     255: No Collision 
 
 
